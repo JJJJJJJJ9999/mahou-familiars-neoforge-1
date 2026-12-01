@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    { "item": "minecraft:paper" },
+    { "item": "minecraft:lead" },
+    { "item": "minecraft:amethyst_shard" },
+    { "item": "minecraft:redstone" }
+  ],
+  "result": {
+    "id": "mahou_familiars:familiarise_scroll",
+    "count": 1
+  }
+}
